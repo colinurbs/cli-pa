@@ -1,0 +1,13 @@
+llama-cpp-python
+huggingface_hub
+ddgs
+rich
+beautifulsoup4
+requests
+sentence-transformers
+numpy
+faster-whisper
+sounddevice
+scipy
+openwakeword
+onnxruntime
